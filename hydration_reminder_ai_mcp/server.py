@@ -2,7 +2,7 @@
 """
 Hydration tracking, reminders, and daily water intake analysis — MEOK AI Labs."""
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json
 import math
